@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>聯絡 · 千技能</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:wght@400;500&family=Noto+Sans+TC:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="logo">千技能<span>.</span></a>
+      <div class="search-box">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+        </svg>
+        <input type="search" id="skill-search" placeholder="搜尋技能…" autocomplete="off" onkeydown="if(event.key==='Enter'){location.href='../index.html'}" />
+      </div>
+      <nav class="nav">
+        <a href="../index.html">技能</a>
+        <a href="about.html">簡介</a>
+        <a href="contact.html" class="active">聯絡</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="page-title">聯絡方式</h1>
+    <p class="page-subtitle">有興趣預約技能，或只是想先聊聊，歡迎直接聯絡。</p>
+
+    <div class="content-block">
+      <ul class="contact-list">
+        <li>
+          <span class="label">電郵</span>
+          <a href="mailto:hello@example.com">hello@example.com</a>
+        </li>
+        <li>
+          <span class="label">WhatsApp</span>
+          <span>+852 0000 0000</span>
+        </li>
+        <li>
+          <span class="label">Instagram</span>
+          <a href="#" target="_blank" rel="noopener">@thousand.skills</a>
+        </li>
+        <li>
+          <span class="label">服務地區</span>
+          <span>香港（主要）· 線上全球</span>
+        </li>
+        <li>
+          <span class="label">回覆時間</span>
+          <span>通常 24 小時內</span>
+        </li>
+      </ul>
+
+      <div style="margin-top: 2.5rem;">
+        <button type="button" class="btn btn-primary" data-open-booking data-skill-id="general" data-skill-name="一般查詢 / 預約">
+          直接預約 / 查詢
+        </button>
+      </div>
+
+      <h2 style="margin-top: 2.5rem;">預約前請先告訴我</h2>
+      <p style="color: var(--text-muted); font-size: 0.95rem;">
+        想預約哪一項技能、大概時間、線上或線下、以及你希望達到的目的。
+        這樣我可以更快確認是否合適，並給出更準確的回覆。
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div>© 千技能 · The Man of a Thousand Skills</div>
+    <div class="visitor-counter">瀏覽人次 <strong id="visitor-count">—</strong></div>
+  </footer>
+
+  <!-- 共用預約 Modal（與 skill 頁相同結構） -->
+  <div class="modal-overlay" id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="booking-title">
+    <div class="modal">
+      <button type="button" class="modal-close" aria-label="關閉">×</button>
+
+      <div id="booking-form-wrap">
+        <h2 id="booking-title">預約 / 查詢</h2>
+        <div class="modal-skill" id="booking-skill-name">—</div>
+
+        <form id="booking-form" novalidate>
+          <input type="hidden" id="booking-skill-id" value="" />
+
+          <div class="form-group">
+            <label for="booking-name">你的稱呼 *</label>
+            <input type="text" id="booking-name" name="name" placeholder="例如：Alex" required />
+            <div class="form-error">請填寫稱呼</div>
+          </div>
+
+          <div class="form-group">
+            <label for="booking-contact">聯絡方式 *（WhatsApp / 電郵 / 電話）</label>
+            <input type="text" id="booking-contact" name="contact" placeholder="+852 或 email@example.com" required />
+            <div class="form-error">請填寫聯絡方式</div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="booking-date">希望日期 *</label>
+              <input type="date" id="booking-date" name="date" required />
+              <div class="form-error">請選擇日期</div>
+            </div>
+            <div class="form-group">
+              <label for="booking-time">希望時段 *</label>
+              <select id="booking-time" name="time" required>
+                <option value="">請選擇</option>
+                <option value="上午 10:00–12:00">上午 10:00–12:00</option>
+                <option value="下午 14:00–16:00">下午 14:00–16:00</option>
+                <option value="下午 16:00–18:00">下午 16:00–18:00</option>
+                <option value="晚上 19:00–21:00">晚上 19:00–21:00</option>
+                <option value="其他（請在備註說明）">其他（請在備註說明）</option>
+              </select>
+              <div class="form-error">請選擇時段</div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="booking-mode">形式 *</label>
+            <select id="booking-mode" name="mode" required>
+              <option value="">請選擇</option>
+              <option value="線上（視訊 / 語音）">線上（視訊 / 語音）</option>
+              <option value="線下 · 香港">線下 · 香港</option>
+              <option value="待商議">待商議</option>
+            </select>
+            <div class="form-error">請選擇形式</div>
+          </div>
+
+          <div class="form-group">
+            <label for="booking-note">備註（可選）</label>
+            <textarea id="booking-note" name="note" placeholder="想達成的目標、特殊要求、或方便的聯絡時間…"></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary btn-block">送出預約</button>
+            <p class="form-note">送出後會收到確認，通常 24 小時內回覆</p>
+          </div>
+        </form>
+      </div>
+
+      <div class="booking-success" id="booking-success">
+        <div class="icon">✓</div>
+        <h3>預約已送出</h3>
+        <p>感謝你的預約。我會盡快與你確認時間與細節。</p>
+        <a href="#" class="btn btn-primary btn-block" id="btn-mailto">用電郵再傳送一次</a>
+        <button type="button" class="btn btn-outline btn-block" style="margin-top:0.5rem;" onclick="document.getElementById('booking-modal').classList.remove('open');document.body.style.overflow='';">關閉</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
