@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>千技能 · The Man of a Thousand Skills</title>
+  <meta name="description" content="一個擁有一千種技能的男人。陪伴服務 · 技能共享。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:wght@400;500&family=Noto+Sans+TC:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">千技能<span>.</span></a>
+      <div class="search-box">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+        </svg>
+        <input type="search" id="skill-search" placeholder="搜尋技能…" autocomplete="off" />
+      </div>
+      <nav class="nav">
+        <a href="index.html" class="active">技能</a>
+        <a href="pages/about.html">簡介</a>
+        <a href="pages/contact.html">聯絡</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="page-title">一千種技能</h1>
+    <p class="page-subtitle">
+      陪伴 · 指導 · 共享。每一格是一項可預約的技能。將滑鼠移上或輕觸，即可看見真實樣貌。
+    </p>
+
+    <div class="skills-grid" id="skills-grid">
+      <!-- 由 JS 動態渲染 -->
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div>© 千技能 · The Man of a Thousand Skills</div>
+    <div class="visitor-counter">瀏覽人次 <strong id="visitor-count">—</strong></div>
+  </footer>
+
+  <script src="js/skills-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

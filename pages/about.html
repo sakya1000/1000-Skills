@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>簡介 · 千技能</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:wght@400;500&family=Noto+Sans+TC:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="logo">千技能<span>.</span></a>
+      <div class="search-box">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+        </svg>
+        <input type="search" id="skill-search" placeholder="搜尋技能…" autocomplete="off" onkeydown="if(event.key==='Enter'){location.href='../index.html'}" />
+      </div>
+      <nav class="nav">
+        <a href="../index.html">技能</a>
+        <a href="about.html" class="active">簡介</a>
+        <a href="contact.html">聯絡</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="page-title">關於千技能</h1>
+    <p class="page-subtitle">一個普通人，用時間累積出一千種可以被需要的能力。</p>
+
+    <div class="content-block">
+      <p>
+        「千技能」不是超人，而是把「會一點點」變成「可以幫到人」的實踐。
+        從粵語陪聊、手沖咖啡、行山嚮導，到 Excel 公式、面試模擬、深度傾聽——
+        每一項技能都經過真實使用與反覆打磨。
+      </p>
+
+      <h2>理念</h2>
+      <p>
+        在這個效率至上的時代，很多人需要的不是專家，而是一個「剛好會」且願意陪伴的人。
+        技能可以是專業指導，也可以只是一起度過一段時間。
+      </p>
+
+      <h2>服務形式</h2>
+      <p>
+        線上或線下皆可。時間、地點、深度由雙方共同決定。
+        每一個技能頁面都設有案例照片與影片位置，方便你了解實際呈現方式。
+      </p>
+
+      <h2>為什麼是「一千」？</h2>
+      <p>
+        一千是一個方向，而非終點。目前網站展示的是已整理、可立即預約的部分。
+        真正的清單會持續擴充，因為生活本身就是技能的來源。
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div>© 千技能 · The Man of a Thousand Skills</div>
+    <div class="visitor-counter">瀏覽人次 <strong id="visitor-count">—</strong></div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
